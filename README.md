@@ -43,6 +43,7 @@ pip install phm-lite-check pytest
 pytest tests/ -q
 ```
 
+<<<<<<< HEAD
 50 tests, no network, fully deterministic.
 
 ## MHS-style hardware action guard (v0.2.0)
@@ -70,6 +71,9 @@ guard = MHSActionGuard(mode="deny")   # or "guide"; denies/guides only device-sh
 This is an independent, deterministic implementation aligned with publicly
 described MHS concepts (read/write primitives, device safety limits); it is not
 an official SDK and implements no Anthropic protocol internals.
+=======
+16 tests, no network, fully deterministic.
+>>>>>>> fe4b437 (strands-phm-guard v0.1.0: deterministic physics/bounds intervention for Strands Agents)
 
 ## Scope note
 
