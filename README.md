@@ -43,7 +43,6 @@ pip install phm-lite-check pytest
 pytest tests/ -q
 ```
 
-<<<<<<< HEAD
 50 tests, no network, fully deterministic.
 
 ## MHS-style hardware action guard (v0.2.0)
@@ -71,12 +70,16 @@ guard = MHSActionGuard(mode="deny")   # or "guide"; denies/guides only device-sh
 This is an independent, deterministic implementation aligned with publicly
 described MHS concepts (read/write primitives, device safety limits); it is not
 an official SDK and implements no Anthropic protocol internals.
-=======
-16 tests, no network, fully deterministic.
->>>>>>> fe4b437 (strands-phm-guard v0.1.0: deterministic physics/bounds intervention for Strands Agents)
 
 ## Scope note
 
 This is a thin rule-table layer: it validates **numeric argument bounds** (speed-of-light ceiling, negative-physical-quantity rejection, non-finite rejection, configurable per-argument hard limits). It does not parse natural language and does not call any model.
 
 Related proposal: [strands-agents/harness-sdk#5934](https://github.com/strands-agents/harness-sdk/issues/5934).
+
+## Commercial & Support
+
+- **Related skills on Agensi** — [`phm-mcp-server`](https://www.agensi.io/skills/phm-mcp-server) ($9 one-time) and [`MolCheck`](https://www.agensi.io/skills/phm-molcheck) ($14.9/mo): the deterministic physics checkers packaged as agent skills.
+- **Enterprise use** — custom rule families, fleet-wide deployment, audit engagement: contact `14788045967@163.com`.
+
+This guard itself remains Apache-2.0 / MIT and free.
